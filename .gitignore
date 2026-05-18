@@ -1,0 +1,14 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.asv
+*.m~
+
+# Matlab generated cache/temp files
+*.mex*
+slprj/
+codegen/
+*.log
+
+# Local temp working directory is created outside this repo by run_pipeline.ps1
+flute_matlab_work/
